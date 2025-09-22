@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+    <div class="display">
+      <div class="history" id="history"></div>
+      <div class="display-text" id="display">0</div>
+    </div>
+    <div class="buttons">
+      <button class="scientific" onclick="scientificFunction('sin')">sin</button>
+      <button class="scientific" onclick="scientificFunction('cos')">cos</button>
+      <button class="scientific" onclick="scientificFunction('tan')">tan</button>
+      <button class="scientific" onclick="scientificFunction('log')">log</button>
+      <button class="scientific" onclick="scientificFunction('ln')">ln</button>
+
+      <button class="scientific" onclick="scientificFunction('sqrt')">&#8730;</button>
+      <button class="scientific" onclick="appendToDisplay('^')">x^y</button>
+      <button class="scientific" onclick="scientificFunction('factorial')">x!</button>
+      <button class="clear" onclick="clearAll()">AC</button>
+      <button class="clear" onclick="clearEntry()">CE</button>
+
+      <button class="scientific" onclick="appendToDisplay('(')">(</button>
+      <button class="scientific" onclick="appendToDisplay(')')">)</button>
+      <button class="scientific" onclick="appendToDisplay('%')">%</button>
+      <button class="operator" onclick="appendToDisplay('/')">&#247;</button>
+      <button class="clear" onclick="backspace()">&#9003;</button>
+
+      <button onclick="appendToDisplay('7')">7</button>
+      <button onclick="appendToDisplay('8')">8</button>
+      <button onclick="appendToDisplay('9')">9</button>
+      <button class="operator" onclick="appendToDisplay('*')">&#215;</button>
+      <button class="scientific" onclick="appendToDisplay('Math.PI')">&pi;</button>
+
+      <button onclick="appendToDisplay('4')">4</button>
+      <button onclick="appendToDisplay('5')">5</button>
+      <button onclick="appendToDisplay('6')">6</button>
+      <button class="operator" onclick="appendToDisplay('-')">-</button>
+      <button class="scientific" onclick="appendToDisplay('Math.E')">e</button>
+
+      <button onclick="appendToDisplay('1')">1</button>
+      <button onclick="appendToDisplay('2')">2</button>
+      <button onclick="appendToDisplay('3')">3</button>
+      <button class="operator" onclick="appendToDisplay('+')">+</button>
+      <button class="scientific" onclick="scientificFunction('abs')">|x|</button>
+
+      <button class="zero" onclick="appendToDisplay('0')">0</button>
+      <button onclick="appendToDisplay('.')">.</button>
+      <button class="equals" onclick="calculate()">=</button>
+      <button class="scientific" onclick="toggleSign()">&plusmn;</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
